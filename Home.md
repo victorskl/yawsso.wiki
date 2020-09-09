@@ -33,6 +33,12 @@ Someday, we won't need this anymore. But, until then this tool sync up AWS CLI v
 
 If this tools is not working for you, try the following:
 
+- https://github.com/99designs/aws-vault
 - https://github.com/benkehoe/aws-sso-credential-process
 - https://github.com/flyinprogrammer/aws-sso-fetcher
 - https://gist.github.com/sgtoj/af0ed637b1cc7e869b21a62ef56af5ac
+
+### STS - SAML with screen scraping
+
+- https://github.com/Versent/saml2aws (screen scraping except Okta)
+- https://github.com/cevoaustralia/aws-google-auth
