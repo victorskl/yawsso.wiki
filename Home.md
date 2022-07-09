@@ -1,4 +1,14 @@
-Welcome to the yawsso wiki!
+## Release 1.0.0 Notes
+
+With `yawsso-v1.0.0` release, the code base has been made especially improvement in terms of security aspect. Part of security revamp, this **repo main branch git history has been rewritten** to address some 3rd parties (both public and private) DevSecOps scan and reports such as GitGuardian, TruffleHog, Detect Secrets, LGTM, CodeQL, CodeClimate, etc.
+
+* If you have forked this repo without any major changes made at your copy then I'd recommend to just simply delete and re-fork it.
+* If you have some changes and, no upstream PR made then I'd recommend to make a git diff against relevant tags for your changes, then delete your copy, re-fork and re-apply your patch on top of the newer code base.
+* Apology for inconvenience. But. I had to make this tool to be able to be usable in some strict environment.
+
+This won't apply to normal `yawsso` CLI user who do not need to touch the source code at all. Simply enjoy the new-improved program. 🙂 
+
+-victor
 
 
 ## Upstream Tracking
