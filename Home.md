@@ -1,6 +1,6 @@
 ## Release 1.0.0 Notes
 
-With `yawsso-v1.0.0` release, the code base has been made especially improvement in terms of security aspect. Part of security revamp, this **repo main branch git history has been rewritten** to address some 3rd parties (both public and private) DevSecOps scan and reports such as GitGuardian, TruffleHog, Detect Secrets, LGTM, CodeQL, CodeClimate, some internal scans, etc.
+With `yawsso-v1.0.0` release, the code base has been made especially improvement in terms of security aspect. Part of security revamp, this **repo main branch git history has been rewritten** to address some 3rd parties (both public and private) DevSecOps scan and reports such as GitGuardian, TruffleHog, Detect Secrets, LGTM, CodeQL, CodeClimate, some internal scans, etc. [Here is tweet](https://twitter.com/vskl/status/1548932295674843136).
 
 * If you have forked this repo without any major changes made at your copy then I'd recommend to just simply delete and re-fork it.
 * If you have some changes and, no upstream PR made then I'd recommend to make a git diff against relevant tags for your changes, then delete your copy, re-fork and re-apply your patch on top of the newer code base.
